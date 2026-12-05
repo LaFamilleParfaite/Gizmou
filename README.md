@@ -20,33 +20,6 @@ Windows peut afficher « Windows a protégé votre ordinateur » : l'application
 
 ---
 
-## ⚠️ Bug connu – Fiche de joueur
-
-Un problème technique dans l'application empêche actuellement de compléter la fiche de joueur directement depuis l'application et de faire passer l'étape au vert.
-
-En attendant la publication d'un correctif, **vous pouvez compléter votre fiche directement sur le site web**. La synchronisation avec l'application se fera automatiquement. 
-
-*(Note : La fonction des champions détestés nécessite un forfait payant).*
-
-👉 **Remplir votre fiche sur le site :** [https://lolesport.lafamilleparfaite.com/tableau?tab=fiche](https://lolesport.lafamilleparfaite.com/tableau?tab=fiche)
-
-Désolé pour cet inconvénient et merci pour votre patience pendant que nous travaillons sur le correctif !
-
----
-
-## ⚠️ Known Bug – Player Card
-
-A technical issue currently prevents completing the player card step directly within the app (turning it green).
-
-While we work on a fix, **you can complete your player card directly on the website**. It will sync properly with the app.
-
-*(Note: The hated champions feature requires a paid plan).*
-
-👉 **Complete your card on the website:** [https://lolesport.lafamilleparfaite.com/tableau?tab=fiche](https://lolesport.lafamilleparfaite.com/tableau?tab=fiche)
-
-We apologize for the inconvenience and thank you for your patience!
-
----
 
 ## Ce que fait Gizmou
 
