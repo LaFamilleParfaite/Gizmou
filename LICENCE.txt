@@ -1,4 +1,4 @@
-Tourniquet — La Famille Parfaite (application Windows)
+Gizmou — La Famille Parfaite (application Windows)
 Copyright (c) 2026 La Famille Parfaite. Tous droits réservés. / All rights reserved.
 
 Ce logiciel et son code source sont le fruit des idées de leur autrice, réalisés avec les moyens du bord.
