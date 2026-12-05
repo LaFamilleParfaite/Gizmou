@@ -1,9 +1,9 @@
-# Tourniquet — La Famille Parfaite
+# Gizmou — La Famille Parfaite
 
 **L'application Windows de [lolesport.lafamilleparfaite.com](https://lolesport.lafamilleparfaite.com), la communauté québécoise de League of Legends.**  
 Cups du samedi, équipes, organisations, tournois, scrims, billets, statistiques et Généa-LoL, dans une application rapide, en français et en anglais, qui se met à jour toute seule.
 
-> **Version 1.0** · Windows 10 et 11 · *English summary at the bottom.*
+> **Version Alpha 1.6** · Windows 10 et 11 · *English summary at the bottom.*
 
 ---
 
@@ -13,8 +13,8 @@ Cups du samedi, équipes, organisations, tournois, scrims, billets, statistiques
 
 | Fichier | C'est quoi |
 |---|---|
-| `LoLEsport-win-Setup.exe` | **L'installateur.** Double-clic : Tourniquet s'installe dans ton dossier Windows (aucun droit d'administrateur), crée son raccourci et se met à jour tout seul. |
-| `LoLEsport-win-Portable.zip` | **La version portable.** Décompresse le dossier n'importe où et lance `LolEsport.exe` : rien n'est installé. |
+| `Gizmou-win-Setup.exe` | **L'installateur.** Double-clic : Gizmou s'installe dans ton dossier Windows (aucun droit d'administrateur), crée son raccourci et se met à jour tout seul. |
+| `Gizmou-win-Portable.zip` | **La version portable.** Décompresse le dossier n'importe où et lance `Gizmou.exe` : rien n'est installé. |
 
 Windows peut afficher « Windows a protégé votre ordinateur » : l'application n'est pas encore signée par un certificat payant. Clique **Informations complémentaires → Exécuter quand même**, après avoir vérifié l'empreinte du fichier (ci-dessous).
 
@@ -48,7 +48,7 @@ We apologize for the inconvenience and thank you for your patience!
 
 ---
 
-## Ce que fait Tourniquet
+## Ce que fait Gizmou
 
 | | |
 |---|---|
@@ -60,16 +60,20 @@ We apologize for the inconvenience and thank you for your patience!
 | 🌳 **Généa-LoL** | L'arbre des liens entre joueurs |
 | 🔄 **Mises à jour automatiques** | La nouvelle version se télécharge, puis propose « Redémarrer maintenant / Plus tard » |
 
-Tourniquet fonctionne aussi sur un PC sans League of Legends installé, à l'exception des fonctionnalités qui communiquent directement avec le client du jeu (ex. importer sa liste d'amis, ouvrir une partie personnalisée).
+Gizmou fonctionne aussi sur un PC sans League of Legends installé, à l'exception des fonctionnalités qui communiquent directement avec le client du jeu (ex. importer sa liste d'amis, ouvrir une partie personnalisée).
 
 ---
+
+## Le code source
+
+Le code de l'application est ouvert à la lecture : télécharge-le sur **[lolesport.lafamilleparfaite.com/telecharger](https://lolesport.lafamilleparfaite.com/telecharger)** (`Gizmou-code-source.zip`) pour voir exactement ce qu'elle fait sur ton ordinateur, ou pour la compiler toi-même (voir `COMPILER.md` dans le zip). Une copie compilée par toi n'est pas la version officielle : le site la reconnaît à son empreinte.
 
 ## Vérifier un fichier téléchargé (SHA-256)
 
 La page de téléchargement affiche l'empreinte SHA-256 de chaque fichier. Dans PowerShell, dans le dossier du téléchargement :
 
 ```powershell
-Get-FileHash .\LoLEsport-win-Setup.exe -Algorithm SHA256
+Get-FileHash .\Gizmou-win-Setup.exe -Algorithm SHA256
 ```
 
 Le résultat doit être identique à l'empreinte affichée sur la page. Un seul octet changé donne une empreinte complètement différente.
@@ -77,7 +81,7 @@ Le résultat doit être identique à l'empreinte affichée sur la page. Un seul 
 ## Sécurité
 
 - **Aucune clé dans l'application** : ni Riot, ni Discord, ni Stripe. Elles restent sur le serveur, qui revérifie chaque action.
-- **Paiements** : Tourniquet ouvre seulement les pages sécurisées de Stripe. Il ne voit jamais ta carte. Les organisations reçoivent l'argent de leurs tournois sur leur propre compte Stripe, sans jamais donner de clé.
+- **Paiements** : Gizmou ouvre seulement les pages sécurisées de Stripe. Il ne voit jamais ta carte. Les organisations reçoivent l'argent de leurs tournois sur leur propre compte Stripe, sans jamais donner de clé.
 - **Ta connexion** est gardée chiffrée sur ton PC (protection de Windows).
 - **Ton compte Riot** : son identifiant technique (PUUID) n'est jamais affiché ni envoyé à d'autres joueurs.
 - **Chaque version officielle a une empreinte** connue du serveur : une copie modifiée est repérée.
@@ -91,15 +95,16 @@ Le bouton **« 🐞 Trouver un bug »**, en bas de chaque page de l'application,
 ## Droits
 
 - © 2026 La Famille Parfaite. **Tous droits réservés** — voir [LICENCE.txt](LICENCE.txt).
-- **League of Legends** : *Tourniquet — La Famille Parfaite isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing League of Legends. League of Legends and Riot Games are trademarks or registered trademarks of Riot Games, Inc.*
+- **League of Legends** : *Gizmou — La Famille Parfaite isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing League of Legends. League of Legends and Riot Games are trademarks or registered trademarks of Riot Games, Inc.*
 
 ---
 
 ## English summary
 
-**Tourniquet** is the Windows app of [lolesport.lafamilleparfaite.com](https://lolesport.lafamilleparfaite.com), the Quebec League of Legends community: Saturday Cups, teams, organizations, tournaments, scrims, tickets, stats and Généa-LoL, in French and English, with automatic updates.
+**Gizmou** is the Windows app of [lolesport.lafamilleparfaite.com](https://lolesport.lafamilleparfaite.com), the Quebec League of Legends community: Saturday Cups, teams, organizations, tournaments, scrims, tickets, stats and Généa-LoL, in French and English, with automatic updates.
 
-- **Download**: [lolesport.lafamilleparfaite.com/telecharger](https://lolesport.lafamilleparfaite.com/telecharger) — `LoLEsport-win-Setup.exe` (installer, automatic updates) or `LoLEsport-win-Portable.zip` (unzip and run `LolEsport.exe`). Works without League of Legends installed, except features that talk to the local game client.
-- **Verify your download**: `Get-FileHash .\LoLEsport-win-Setup.exe -Algorithm SHA256` must match the fingerprint shown on the download page.
+- **Download**: [lolesport.lafamilleparfaite.com/telecharger](https://lolesport.lafamilleparfaite.com/telecharger) — `Gizmou-win-Setup.exe` (installer, automatic updates) or `Gizmou-win-Portable.zip` (unzip and run `Gizmou.exe`). Works without League of Legends installed, except features that talk to the local game client.
+- **Source code**: `Gizmou-code-source.zip` on the download page, readable and compilable for verification (see LICENCE.txt).
+- **Verify your download**: `Get-FileHash .\Gizmou-win-Setup.exe -Algorithm SHA256` must match the fingerprint shown on the download page.
 - **Security**: no keys in the app, payments only on Stripe's secure pages, Riot PUUIDs never shown. Report security issues to support@lafamilleparfaite.com.
 - © 2026 La Famille Parfaite — **all rights reserved**. See [LICENCE.txt](LICENCE.txt).
